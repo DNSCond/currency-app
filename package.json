@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "name": "currency-app",
+  "version": "0.0.0",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "scripts": {
+    "deploy": "devvit upload",
+    "dev": "dotenv -e .env -- devvit playtest",
+    "login": "devvit login",
+    "launch": "devvit publish",
+    "type-check": "tsc --build"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.5",
+    "@li/regexp-escape-polyfill": "npm:@jsr/li__regexp-escape-polyfill@^0.3.4",
+    "anthelpers": "^0.1.3"
+  },
+  "devDependencies": {
+    "dotenv-cli": "8.0.0",
+    "typescript": "5.8.3"
+  }
+}
